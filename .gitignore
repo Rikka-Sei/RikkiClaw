@@ -1,0 +1,17 @@
+.direnv/
+.env
+.env.*
+!.env.example
+
+# Rust
+/target/
+
+# Web
+node_modules/
+dist/
+.vite/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
